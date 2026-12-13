@@ -1,0 +1,10 @@
+athlete_or_group,event,metric,value,source
+Dimitry Domakov,Antwerp Chase-Off 2023,evasion_rate_pct,75,https://www.worldchasetag.com/news/antwerpen-chase-off
+Dimitry Domakov,Antwerp Chase-Off 2023,avg_evasion_time_s_more_than,18,https://www.worldchasetag.com/news/antwerpen-chase-off
+Loic Giorgi,Antwerp Chase-Off 2023,consecutive_evasions,6,https://www.worldchasetag.com/news/antwerpen-chase-off
+Xavia Rodriguez,reported Jan 2025 as existing adult record,consecutive_evasions,8,https://www.worldchasetag.com/news/first-wct-academy-event-in-toulouse
+Amy Baldwin,ranked chases (profile snapshot),tag_rate_pct (33/36),92,https://www.worldchasetag.com/chasers
+Amy Baldwin,ranked chases (profile snapshot),evasion_rate_pct (14/44),32,https://www.worldchasetag.com/chasers
+Amy Baldwin,ranked chases (profile snapshot),avg_tag_time_s,10.8,https://www.worldchasetag.com/chasers
+Amy Baldwin,ranked chases (profile snapshot),avg_evasion_time_s,15.1,https://www.worldchasetag.com/chasers
+All athletes,WCT USA 2020,avg_chase_time_s,13.2,https://wct.webflow.io/tradingcards
